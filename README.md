@@ -1,4 +1,3 @@
-# --- START OF README.md ---
 
 # Rust Terminal Banking System
 
@@ -38,4 +37,3 @@ The application is built using a structured approach that separates data modelin
 - **Transactions**: Input numerical values to increment the account balance.
 - **Session Termination**: Type `exit` to stop the loop and generate a final financial report including currency conversion.
 
-# --- END OF README.md ---
